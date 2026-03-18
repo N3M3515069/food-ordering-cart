@@ -1,0 +1,97 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Poppins', sans-serif; }
+
+body {
+  background: #f1f5f9;
+  color: #0f172a;
+  transition: 0.3s;
+}
+
+body.dark {
+  background: #0f172a;
+  color: white;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: #e2e8f0;
+}
+
+body.dark header {
+  background: #020617;
+}
+
+.header-controls {
+  display: flex;
+  gap: 10px;
+}
+
+input, select, button {
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+}
+.container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.menu, .cart {
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+body.dark .menu, body.dark .cart {
+  background: #1e293b;
+}
+
+.menu {
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: #e2e8f0;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+body.dark .card {
+  background: #334155;
+}
+
+.card:hover { transform: translateY(-5px); }
+
+.card div {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+button {
+  background: #22c55e;
+  color: white;
+  cursor: pointer;
+}
+
+.qty-btn { background: #3b82f6; margin: 5px; }
+
+.checkout {
+  width: 100%;
+  margin-top: 10px;
+  background: #f97316;
+}
+
+.total { margin-top: 15px; font-size: 18px; font-weight: bold; }

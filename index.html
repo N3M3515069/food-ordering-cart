@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Ordering Cart</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <h1>🍔 FoodieHub</h1>
+
+  <div class="header-controls">
+    <select id="category" onchange="filterCategory()">
+      <option value="all">All</option>
+      <option value="fast">Fast Food</option>
+      <option value="dessert">Dessert</option>
+      <option value="drink">Drinks</option>
+    </select>
+
+    <input type="text" id="search" placeholder="Search food..." onkeyup="searchItems()">
+
+    <button onclick="toggleTheme()">🌙</button>
+  </div>
+</header>
+
+<div class="container">
+  <div class="menu">
+    <h2>Menu</h2>
+    <div id="menu" class="grid"></div>
+  </div>
+
+  <div class="cart">
+    <h2>Cart</h2>
+    <div id="cart"></div>
+    <div class="total">Total: ₹<span id="total">0</span></div>
+    <button class="checkout">Checkout</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
